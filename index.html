@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop - 品味每一刻的完美</title>
+    <link rel="stylesheet" href="style.css">
+
+   
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <div class="logo" onclick="scrollToSection('home')">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                    <line x1="6" y1="2" x2="6" y2="4"></line>
+                    <line x1="10" y1="2" x2="10" y2="4"></line>
+                    <line x1="14" y1="2" x2="14" y2="4"></line>
+                </svg>
+                <span>Coffee Shop</span>
+            </div>
+
+            <nav class="desktop-nav">
+                <a href="#home" onclick="scrollToSection('home')" data-section="home">首頁</a>
+                <a href="#about" onclick="scrollToSection('about')" data-section="about">關於我們</a>
+                <a href="#menu" onclick="scrollToSection('menu')" data-section="menu">咖啡菜單</a>
+                <a href="#features" onclick="scrollToSection('features')" data-section="features">特色服務</a>
+                <a href="#contact" onclick="scrollToSection('contact')" data-section="contact">聯絡我們</a>
+            </nav>
+
+            <button class="cta-button desktop-only">線上訂購</button>
+
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span class="menu-icon">☰</span>
+                <span class="close-icon">✕</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <nav>
+            <a href="#home" onclick="scrollToSection('home')">首頁</a>
+            <a href="#about" onclick="scrollToSection('about')">關於我們</a>
+            <a href="#menu" onclick="scrollToSection('menu')">咖啡菜單</a>
+            <a href="#features" onclick="scrollToSection('features')">特色服務</a>
+            <a href="#contact" onclick="scrollToSection('contact')">聯絡我們</a>
+            <button class="cta-button mobile">線上訂購</button>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                    <line x1="6" y1="2" x2="6" y2="4"></line>
+                    <line x1="10" y1="2" x2="10" y2="4"></line>
+                    <line x1="14" y1="2" x2="14" y2="4"></line>
+                </svg>
+            </div>
+            <h1>品味每一刻的完美</h1>
+            <p>在這裡，每一杯咖啡都是用心調製的藝術品。我們精選世界各地最優質的咖啡豆，為您呈現最純粹的咖啡體驗。</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('menu')">探索菜單</button>
+                <button class="btn-secondary" onclick="scrollToSection('about')">了解更多</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1663141214785-4dad16507ea2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXJpc3RhJTIwbWFraW5nJTIwY29mZmVlfGVufDF8fHx8MTc2MDM1NDcxMHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Barista making coffee">
+                    <div class="experience-badge">
+                        <div class="experience-number">10+</div>
+                        <div class="experience-text">年專業經驗</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="section-label">關於我們</p>
+                    <h2>用心烘焙，品味生活</h2>
+                    <p class="description">我們的咖啡店成立於2015年，致力於為每位顧客提供最優質的咖啡體驗。從選豆、烘焙到沖煮，每一個步驟都經過精心設計，只為呈現咖啡最完美的風味。</p>
+                    <p class="description">我們相信，一杯好咖啡不僅是飲品，更是一種生活態度。在這裡，您可以暫時遠離喧囂，享受寧靜的時光，品味生活中的每一個美好瞬間。</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="8" r="6"></circle>
+                                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>精選咖啡豆</h3>
+                                <p>來自世界各地的優質產區，經過嚴格篩選</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>用心調製</h3>
+                                <p>專業咖啡師精心沖煮每一杯咖啡</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>溫馨氛圍</h3>
+                                <p>舒適的環境，讓您放鬆身心</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">精選菜單</p>
+                <h2>我們的招牌咖啡</h2>
+                <p class="section-description">每一杯咖啡都由專業咖啡師精心調製，使用最新鮮的咖啡豆，為您帶來最佳的咖啡體驗</p>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1635090976010-d3f6dfbb1bac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsYXR0ZSUyMGNvZmZlZSUyMGN1cHxlbnwxfHx8fDE3NjAzMzA1NDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="拿鐵咖啡">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>拿鐵咖啡</h3>
+                            <span class="price">NT$ 150</span>
+                        </div>
+                        <p>經典義式咖啡，濃郁咖啡與綿密奶泡的完美結合</p>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlc3ByZXNzbyUyMGNvZmZlZXxlbnwxfHx8fDE3NjAzODE5MjN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="濃縮咖啡">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>濃縮咖啡</h3>
+                            <span class="price">NT$ 100</span>
+                        </div>
+                        <p>純粹的義式濃縮，展現咖啡豆最原始的風味</p>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1708430651927-20e2e1f1e8f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYXBwdWNjaW5vJTIwY29mZmVlfGVufDF8fHx8MTc2MDMzNzQwOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="卡布奇諾">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>卡布奇諾</h3>
+                            <span class="price">NT$ 140</span>
+                        </div>
+                        <p>濃縮咖啡搭配蒸奶與綿密奶泡的經典組合</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">為什麼選擇我們</p>
+                <h2>我們的特色</h2>
+                <p class="section-description">我們堅持使用最優質的食材，提供最專業的服務，只為讓您享受最完美的咖啡時光</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-box-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                            <line x1="6" y1="2" x2="6" y2="4"></line>
+                            <line x1="10" y1="2" x2="10" y2="4"></line>
+                            <line x1="14" y1="2" x2="14" y2="4"></line>
+                        </svg>
+                    </div>
+                    <h3>專業烘焙</h3>
+                    <p>自家烘焙咖啡豆，確保每一杯咖啡都新鮮美味</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-box-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>快速服務</h3>
+                    <p>專業團隊為您提供迅速且優質的服務體驗</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-box-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                        </svg>
+                    </div>
+                    <h3>有機認證</h3>
+                    <p>使用有機認證咖啡豆，健康與美味兼具</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-box-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                            <path d="M5 3v4"></path>
+                            <path d="M19 17v4"></path>
+                            <path d="M3 5h4"></path>
+                            <path d="M17 19h4"></path>
+                        </svg>
+                    </div>
+                    <h3>精緻甜點</h3>
+                    <p>搭配手作甜點，讓您的咖啡時光更加完美</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">聯絡我們</p>
+                <h2>歡迎蒞臨</h2>
+                <p class="section-description">我們期待您的光臨，為您提供最優質的咖啡體驗</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>地址</h3>
+                            <p>台北市信義區信義路五段7號</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>電話</h3>
+                            <p>(02) 2345-6789</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>電子郵件</h3>
+                            <p>hello@coffeeshop.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>營業時間</h3>
+                            <p>週一至週五：08:00 - 20:00</p>
+                            <p>週六至週日：09:00 - 21:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>傳送訊息給我們</h3>
+                    <form class="contact-form" onsubmit="return handleSubmit(event)">
+                        <input type="text" placeholder="您的姓名" required>
+                        <input type="email" placeholder="電子郵件" required>
+                        <input type="text" placeholder="主旨" required>
+                        <textarea placeholder="訊息內容" rows="4" required></textarea>
+                        <button type="submit" class="submit-button">送出訊息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                            <line x1="6" y1="2" x2="6" y2="4"></line>
+                            <line x1="10" y1="2" x2="10" y2="4"></line>
+                            <line x1="14" y1="2" x2="14" y2="4"></line>
+                        </svg>
+                        <span>Coffee Shop</span>
+                    </div>
+                    <p>用心烘焙每一顆咖啡豆，為您呈現最純粹的咖啡體驗。品味生活，從一杯好咖啡開始。</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>快速連結</h3>
+                    <ul>
+                        <li><a href="#about">關於我們</a></li>
+                        <li><a href="#menu">咖啡菜單</a></li>
+                        <li><a href="#features">最新消息</a></li>
+                        <li><a href="#contact">聯絡我們</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-hours">
+                    <h3>營業時間</h3>
+                    <ul>
+                        <li>週一 - 週五</li>
+                        <li>08:00 - 20:00</li>
+                        <li class="mt">週六 - 週日</li>
+                        <li>09:00 - 21:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Coffee Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
